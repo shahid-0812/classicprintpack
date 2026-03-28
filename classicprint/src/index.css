@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+
+  --navy-dark: #0f172a;
+  --navy: #1e3a8a;
+  --logo: #1e40af;
+
+  --text-dark: #334155;
+
+  --hero-gradient: linear-gradient(140deg,
+      #dbeafe 0%,
+      #93c5fd 20%,
+      #bfdbfe 40%,
+      #e0f2fe 60%,
+      #c7d2fe 80%,
+      #eef2ff 100%);
+}
+
+@layer components {
+  .primary-btn {
+    @apply bg-[#0B76FA] cursor-pointer rounded-lg px-6 py-2 text-white hover:bg-[#0067e6] transition active:scale-90;
+  }
+
+  .secondary-btn {
+    @apply border border-[#e5e5e5] cursor-pointer rounded-lg px-6 py-2 hover:bg-[#e5e5e5] transition active:scale-90;
+  }
+
+  .input-style {
+    @apply w-full border border-gray-200 rounded-[10px] px-4 py-3 text-sm text-gray-700 focus:outline-none focus:border-[#0B76FA] transition-all;
+  }
+}
+
+@theme {
+  --color-primary-text: #193cb8;
+  --color-secondary-text: #686974;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+
+
+.hero-bg {
+  background: linear-gradient(140deg,
+      #dbeafe 0%,
+      #93c5fd 20%,
+      #bfdbfe 40%,
+      #e0f2fe 60%,
+      #c7d2fe 80%,
+      #eef2ff 100%);
+  ;
+
+}
+
+
+
+.inner-shadow:hover {
+  box-shadow: inset 0 0 15px rgba(0, 255, 255, 0.5);
+  transition: 0.3s ease-in;
+}
+
+
+
+.showcase-bg {
+  background: linear-gradient(to bottom,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0.5) 40%,
+      rgba(255, 255, 255, 0.8) 70%,
+      rgba(255, 255, 255, 1) 100%);
+}
+
+.active {
+  color: #1d4ed8 !important;
+  font-weight: 700;
+  background-color: #d0e6ff;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  /* Fully rounded pill */
+  transition: all 0.3s ease;
+}
+
+.active:hover {
+  background-color: #dbeafe;
+}
+
+.pro-bg {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, #2563eb, transparent);
+}
+
+.card-shadow {
+  box-shadow: 0 0 10px 5px rgba(40, 99, 235, 0.4);
+  /* blue shadow */
+}
